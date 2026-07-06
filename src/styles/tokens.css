@@ -1,0 +1,94 @@
+/* Context Compass design tokens.
+   Light canvas is the default; [data-theme="dark"] is the dark-glow secondary.
+   Heat is applied per-card via inline CSS vars (--glow, --glow-radius, --glow-opacity). */
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* Canvas */
+  --bg: #f4f1ea;
+  --bg-grad-1: #f7f4ee;
+  --bg-grad-2: #ece7dc;
+  --vignette: rgba(60, 40, 10, 0.06);
+
+  /* Ink — text is always high-contrast, at every heat level */
+  --ink: #1a1408;
+  --ink-soft: #6b6459;
+  --ink-faint: #9a9184;
+
+  /* Transcript */
+  --transcript-past: #a49c8e;
+  --transcript-now: #1a1408;
+  --transcript-now-glow: rgba(242, 137, 43, 0.55);
+
+  /* Card surfaces */
+  --card-bg: rgba(255, 253, 248, 0.92);
+  --card-border: rgba(26, 20, 8, 0.14);
+  --card-shadow: 0 6px 24px rgba(50, 35, 10, 0.1);
+
+  /* Type accents */
+  --idea-border: rgba(26, 20, 8, 0.55);
+  --summary-bg: #3b6ea5;
+  --summary-ink: #ffffff;
+  --person-accent: #7a5ea8;
+  --factcheck-green: #2e9e5b;
+  --factcheck-amber: #e0a020;
+  --factcheck-red: #d2422e;
+  --definition-bg: #efe7d6;
+  --commitment-accent: #c98a12;
+  --devil-tint: #9a5a55;
+
+  /* User's own voice (serif, warm ink) */
+  --user-ink: #4a3b1e;
+
+  /* Chrome */
+  --rail-bg: rgba(255, 253, 248, 0.7);
+  --rail-border: rgba(26, 20, 8, 0.1);
+  --hot-glow: rgba(232, 103, 44, 0.9);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0d0d12;
+  --bg-grad-1: #14141c;
+  --bg-grad-2: #08080c;
+  --vignette: rgba(0, 0, 0, 0.55);
+
+  --ink: #fff5e6;
+  --ink-soft: #b8b0a2;
+  --ink-faint: #6f6a60;
+
+  --transcript-past: #5c574d;
+  --transcript-now: #fff5e6;
+  --transcript-now-glow: rgba(255, 165, 31, 0.7);
+
+  --card-bg: rgba(24, 24, 32, 0.82);
+  --card-border: rgba(255, 245, 230, 0.14);
+  --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+
+  --idea-border: rgba(255, 245, 230, 0.6);
+  --summary-bg: #29527f;
+  --summary-ink: #eaf2ff;
+  --person-accent: #b79be6;
+  --factcheck-green: #3ac977;
+  --factcheck-amber: #ffc43f;
+  --factcheck-red: #ff5e47;
+  --definition-bg: #2a2620;
+  --commitment-accent: #ffc94d;
+  --devil-tint: #c98079;
+
+  --user-ink: #e8d5a8;
+
+  --rail-bg: rgba(20, 20, 28, 0.66);
+  --rail-border: rgba(255, 245, 230, 0.1);
+  --hot-glow: rgba(255, 106, 0, 0.95);
+}
+
+/* Motion tokens */
+:root {
+  --ease-enter: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-enter: 280ms;
+  --dur-dismiss: 180ms;
+}
